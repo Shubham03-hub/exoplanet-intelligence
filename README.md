@@ -127,6 +127,25 @@ pip install -r requirements.txt
 
 ---
 
+## Dashboard Preview
+
+### Main Dashboard
+![Main Dashboard](images/exoplanet_intelligence_dashboard.png)
+
+### Planet Mass and Radius Analysis
+![Planet Analysis](images/planet_name_and_radius_chart.png)
+
+### Planet Type Distribution
+![Planet Type Distribution](images/planet_type_distribution.png)
+
+### Discovery Timeline
+![Discovery Timeline](images/discovery_timeline.png)
+
+### Star Temperature Analysis
+![Star Temperature Analysis](images/star_temperature_analysis.png)
+
+-----------
+
 ## Run Project
 
 ### Run Data Preprocessing
