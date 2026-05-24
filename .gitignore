@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+models/saved/*.pkl
+outputs/plots/
+data/processed/
